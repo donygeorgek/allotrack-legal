@@ -108,28 +108,3 @@ the effective date above before the change ships. Continued use after an update 
 ## 11. Contact
 
 Dony George — developer.dony@gmail.com
-
----
-
-## Publishing this policy for free with GitHub Pages
-
-The App Store and Google Play require a **public web URL** for the privacy policy. It must open in a normal browser
-without sign-in, and must be a web page (not a PDF or a link to a repository file).
-
-1. Create a **new public** repository on GitHub, for example `allotrack-privacy` (separate from this private-ish
-   app repo, so only the policy is public).
-2. Add the policy as `index.md` at the repo root (copy the sections above this heading) and commit it. GitHub Pages
-   renders Markdown with the default Jekyll theme. Optionally add `_config.yml` with `title: Allotrack Privacy Policy`.
-3. In the repo go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch
-   `main`, folder `/ (root)`, and **Save**.
-4. After a minute the site is live at `https://<your-github-username>.github.io/allotrack-privacy/`. Open it in a
-   private window to confirm that it loads without logging in.
-5. Paste that URL into:
-   - Play Console → Policy and programs → App content → **Privacy policy**;
-   - App Store Connect → App Information → **Privacy Policy URL** (you can reuse it as the Support URL, or add a
-     mailto page).
-6. Whenever you change the policy, edit `index.md` in that repo and update the effective date. The page updates
-automatically.
-
-Tip: for a cleaner address you can use a user-site repo named `<username>.github.io` and publish at
-`https://<username>.github.io/allotrack-privacy/`.
